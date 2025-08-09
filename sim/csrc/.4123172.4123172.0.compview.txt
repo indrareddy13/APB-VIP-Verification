@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1740026511.523259793, "rt":7.48, "ut":7.79, "st":0.25}}
+{"vcselab":{"timestamp_begin":1740026519.051974825, "rt":0.26, "ut":0.18, "st":0.06}}
+{"link":{"timestamp_begin":1740026519.351534064, "rt":0.36, "ut":0.27, "st":0.10}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1740026511.135164891}
+{"VCS_COMP_START_TIME": 1740026511.135164891}
+{"VCS_COMP_END_TIME": 1740026522.991344816}
+{"VCS_USER_OPTIONS": "-l vcs.log -timescale=1ns/1ps -sverilog -ntb_opts uvm -debug_access+all -full64 -kdb -lca -P /home/cad/eda/SYNOPSYS/VERDI_2022/verdi/T-2022.06-SP1/share/PLI/VCS/LINUX64/novas.tab /home/cad/eda/SYNOPSYS/VERDI_2022/verdi/T-2022.06-SP1/share/PLI/VCS/LINUX64/pli.a ../rtl/apb_if.sv +incdir+../tb +incdir+../source +incdir+../destination ../tb/apb_pkg.sv ../tb/top.sv"}
+{"vcs1": {"peak_mem": 4123728}}
+{"stitch_vcselab": {"peak_mem": 4124219}}
